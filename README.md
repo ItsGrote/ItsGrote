@@ -1,16 +1,14 @@
 ## Hi there 👋
+I`m a Brazillian Computer Science student at State University of Rio de Janeiro (UERJ)
+## About me
+- 🎓 Studying Computer Science at UERJ
+- 🌱 Currently focused on C++
+- 🤔 Learning logic, data structures and algorithms
+- 🧩 Intersted in solving problems and competitive programming 
+- 🚀 Building my first projects and improving everyday
+## Goals
+- Build solid projects
+- Prepare for internships and real-world challenges
+## Tech Stack
+c++ 
 
-<!--
-**ItsGrote/ItsGrote** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
