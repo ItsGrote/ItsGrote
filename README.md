@@ -10,5 +10,5 @@ I`m a Brazillian Computer Science student at State University of Rio de Janeiro 
 - Build solid projects
 - Prepare for internships and real-world challenges
 ## Tech Stack
-c++ 
+C++ | Python
 
